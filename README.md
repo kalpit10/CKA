@@ -1,6 +1,6 @@
-@@PART Exam Blueprint :: What the CKA tests and how the marks are split. Checked on 2026-10-06 against the official CNCF curriculum (v1.35) PDF.
+# Certified Kubernetes Administrator (CKA) Guide
 
-# Exam Blueprint (Domain Weights)
+## Exam Blueprint (Domain Weights)
 
 The exam is hands-on, on a real terminal, with about 17 tasks. Each task has its own weight. A question can be one small task or a multi-step task.
 
