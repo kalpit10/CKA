@@ -12,7 +12,7 @@ The exam is hands-on, on a real terminal, with about 17 tasks. Each task has its
 | Workloads and Scheduling | 15% |
 | Storage | 10% |
 
-> NOTE: Weights verified from the CNCF curriculum PDF (v1.35) and they match your screenshot. The Linux Foundation page says 2 hours for the exam. The 66% pass score is from the KodeKloud guide only. I could not confirm it on the Linux Foundation page, so re-check before booking.
+> NOTE: Weights verified from the CNCF curriculum PDF (v1.35). The Linux Foundation page says 2 hours for the exam. The 66% pass score is from the KodeKloud guide only.
 
 - Troubleshooting is the biggest slice (30%). Learn to read `describe`, `logs` and `Events` fast.
 - Scheduling (Part 2 of these notes) sits inside Workloads and Scheduling (15%), but its ideas (taints, affinity, static pods) show up in troubleshooting too.
@@ -22,7 +22,6 @@ The exam is hands-on, on a real terminal, with about 17 tasks. Each task has its
 
 # Exam Mindset and Speed Setup
 
-- CKA is a hands-on exam. You work on a real terminal. Speed with `kubectl` matters more than theory.
 - Use the exact names given in the task (pod name, service name, file path). A wrong name = lost marks.
 - Always verify at the end of each task (`kubectl get ...`, `kubectl describe ...`).
 - Do not type full YAML by hand. Generate it with `--dry-run=client -o yaml`, then edit.
